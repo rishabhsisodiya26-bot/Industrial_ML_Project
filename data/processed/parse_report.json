@@ -1,0 +1,9 @@
+{
+  "SYNTHETIC_sample_compressor_manual.pdf": {
+    "status": "ok",
+    "pages": 3,
+    "pages_with_warnings": [],
+    "chunks": 4,
+    "duplicates_dropped": 0
+  }
+}

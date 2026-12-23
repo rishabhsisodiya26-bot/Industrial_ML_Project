@@ -1,0 +1,111 @@
+{
+  "features": [
+    "rpm",
+    "motor_power",
+    "torque",
+    "outlet_pressure_bar",
+    "air_flow",
+    "noise_db",
+    "outlet_temp",
+    "wpump_outlet_press",
+    "water_inlet_temp",
+    "water_outlet_temp",
+    "wpump_power",
+    "water_flow",
+    "oilpump_power",
+    "oil_tank_temp",
+    "gaccx",
+    "gaccy",
+    "gaccz",
+    "haccx",
+    "haccy",
+    "haccz"
+  ],
+  "ranges": {
+    "rpm": [
+      480.0,
+      2520.0
+    ],
+    "motor_power": [
+      1402.424603,
+      19454.55908
+    ],
+    "torque": [
+      13.22219668,
+      93.54040537
+    ],
+    "outlet_pressure_bar": [
+      1.0,
+      8.664
+    ],
+    "air_flow": [
+      95.098952,
+      1539.911634
+    ],
+    "noise_db": [
+      39.87901657,
+      74.40198641
+    ],
+    "outlet_temp": [
+      76.90282202,
+      172.7113818
+    ],
+    "wpump_outlet_press": [
+      1.834533447,
+      4.295136136
+    ],
+    "water_inlet_temp": [
+      43.16639156,
+      137.5435308
+    ],
+    "water_outlet_temp": [
+      47.25923766,
+      161.1238052
+    ],
+    "wpump_power": [
+      213.5252074,
+      235.3429099
+    ],
+    "water_flow": [
+      38.5707908,
+      59.17499154
+    ],
+    "oilpump_power": [
+      299.5078588,
+      301.4354827
+    ],
+    "oil_tank_temp": [
+      45.80617755,
+      46.75568952
+    ],
+    "gaccx": [
+      0.540044589,
+      0.726603681
+    ],
+    "gaccy": [
+      0.274649563,
+      0.459811303
+    ],
+    "gaccz": [
+      1.730301322,
+      9.209165817
+    ],
+    "haccx": [
+      1.039909516,
+      1.227133672
+    ],
+    "haccy": [
+      1.270695663,
+      1.461808667
+    ],
+    "haccz": [
+      2.329266672,
+      6.107852312
+    ]
+  },
+  "target": "bearings != Ok",
+  "version": "bearing_lr-d5a2129d",
+  "rows": 1000,
+  "cv_f1_contiguous": 0.83,
+  "cv_f1_shuffled": 0.98
+}

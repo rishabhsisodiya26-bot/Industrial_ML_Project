@@ -1,0 +1,11 @@
+pandas>=3.0.6
+scikit-learn>=1.9.1
+joblib>=1.6.0
+numpy>=2.5.4
+pymupdf>=2.2
+rank-bm25>=0.2.2
+pydantic>=2.14.4
+openai>=3.69.1
+python-dotenv>=1.2.4
+streamlit>=1.68.0
+pytest>=9.2.0

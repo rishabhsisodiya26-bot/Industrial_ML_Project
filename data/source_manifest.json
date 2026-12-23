@@ -1,0 +1,7 @@
+{
+ "cast-resin-transformer-installation-manual.pdf": {"document_type": "equipment_manual", "synthetic": false, "url": null, "note": "Raychem RPG dry transformer O&M manual, Issue 3, 22 Aug 2023"},
+ "pneumatic-pump-maintenance-and-troubleshooting-guide-v1-6.pdf": {"document_type": "equipment_manual", "synthetic": false, "url": null, "note": "QED LEP-150-P/LEP-225-P pump guide (cover says V1.5)"},
+ "pipe_opening_safety_bulletin__july_2004_.pdf": {"document_type": "incident_report", "synthetic": false, "url": null, "note": "CSB Safety Bulletin 2004-03-B"},
+ "CSB-Guide.pdf": {"document_type": "incident_report", "synthetic": false, "url": null, "note": "UCLA LOSH instructor guide summarising CSB reports (secondary source)"},
+ "V2I5P114_IJSATE0525123.pdf": {"document_type": "troubleshooting_paper", "synthetic": false, "url": "https://doi.org/10.63680/ijsate0525114.123", "note": "IJSATE vol 2 issue 5, pump troubleshooting overview"}
+}

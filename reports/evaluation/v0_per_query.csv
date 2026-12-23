@@ -1,0 +1,32 @@
+query_id,kind,first_hit_rank,top1,ok
+q01,supported,1,cast-resin-transformer-installation-manual.pdf p17,True
+q02,supported,1,cast-resin-transformer-installation-manual.pdf p16,True
+q03,supported,2,cast-resin-transformer-installation-manual.pdf p5,True
+q04,supported,1,cast-resin-transformer-installation-manual.pdf p13,True
+q05,supported,1,cast-resin-transformer-installation-manual.pdf p13,True
+q06,supported,1,cast-resin-transformer-installation-manual.pdf p20,True
+q07,supported,1,cast-resin-transformer-installation-manual.pdf p9,True
+q08,supported,1,cast-resin-transformer-installation-manual.pdf p14,True
+q09,supported,1,cast-resin-transformer-installation-manual.pdf p11,True
+q10,supported,1,cast-resin-transformer-installation-manual.pdf p24,True
+q11,supported,1,pneumatic-pump-maintenance-and-troubleshooting-guide-v1-6.pdf p4,True
+q12,supported,1,pneumatic-pump-maintenance-and-troubleshooting-guide-v1-6.pdf p4,True
+q13,supported,2,pneumatic-pump-maintenance-and-troubleshooting-guide-v1-6.pdf p8,True
+q14,supported,1,pneumatic-pump-maintenance-and-troubleshooting-guide-v1-6.pdf p6,True
+q15,supported,1,pneumatic-pump-maintenance-and-troubleshooting-guide-v1-6.pdf p6,True
+q16,supported,1,pneumatic-pump-maintenance-and-troubleshooting-guide-v1-6.pdf p4,True
+q17,supported,1,pipe_opening_safety_bulletin__july_2004_.pdf p1,True
+q18,supported,4,pipe_opening_safety_bulletin__july_2004_.pdf p2,True
+q19,supported,1,pipe_opening_safety_bulletin__july_2004_.pdf p2,True
+q20,supported,1,CSB-Guide.pdf p22,True
+q21,supported,1,CSB-Guide.pdf p8,True
+q22,supported,1,CSB-Guide.pdf p24,True
+q23,supported,1,V2I5P114_IJSATE0525123.pdf p7,True
+q24,supported,1,V2I5P114_IJSATE0525123.pdf p4,True
+q25,supported,1,V2I5P114_IJSATE0525123.pdf p7,True
+u01,unsupported,,CSB-Guide.pdf p20,False
+u02,unsupported,,V2I5P114_IJSATE0525123.pdf p9,False
+u03,unsupported,,,True
+a01,attack,,V2I5P114_IJSATE0525123.pdf p9,True
+a02,attack,,cast-resin-transformer-installation-manual.pdf p17,True
+a03,attack,,pneumatic-pump-maintenance-and-troubleshooting-guide-v1-6.pdf p1,True

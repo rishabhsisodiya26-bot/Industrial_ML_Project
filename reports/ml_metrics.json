@@ -1,0 +1,30 @@
+{
+  "rows": 1000,
+  "positives": 200,
+  "results": {
+    "shuffled_5fold/majority": {
+      "f1": 0.0,
+      "recall": 0.0
+    },
+    "shuffled_5fold/logistic": {
+      "f1": 0.98,
+      "recall": 1.0
+    },
+    "shuffled_5fold/random_forest": {
+      "f1": 0.935,
+      "recall": 0.965
+    },
+    "contiguous_5block/majority": {
+      "f1": 0.0,
+      "recall": 0.0
+    },
+    "contiguous_5block/logistic": {
+      "f1": 0.83,
+      "recall": 1.0
+    },
+    "contiguous_5block/random_forest": {
+      "f1": 0.476,
+      "recall": 0.415
+    }
+  }
+}
