@@ -1,5 +1,7 @@
 # Industrial Maintenance Intelligence Assistant
 
+**Live Demo (Vercel Preview):** https://industrial-ml-assistant.vercel.app
+
 Decision-support prototype combining:
 
 - **PDF Ingestion & Page-Exact Chunking** (`ingestion/`) — PyMuPDF extraction with per-page quality flags, section heading detection, and duplicate removal.
